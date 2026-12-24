@@ -2,18 +2,18 @@
 _Estas a un click de tu independencia financiera_
 
 ## Informe Diario de Mercados - 23/12/2026
-_Generado automaticamente a las 11:42 (hora Argentina)_
+_Generado automaticamente a las 22:00 (hora Argentina)_
 
 ## Mercados generales
 | Activo | Ultimo | Cierre anterior | Variacion |
 |---|---|---|---|
-| S&P 500 | 7,338.43 | 7,318.07 | +0.28% |
-| Nasdaq Composite | 24,823.12 | 24,745.98 | +0.31% |
-| Dow Jones | 49,966.13 | 49,781.23 | +0.37% |
-| EUR/USD | 1.07 | 1.07 | -0.30% |
-| Oro (futuro) | 3,601.20 | 3,607.30 | -0.17% |
-| Petroleo WTI (futuro) | 81.17 | 84.34 | -3.76% |
-| Bono Tesoro EE.UU. 10 anios (rendimiento %) | 5.02 | 5.01 | +0.14% |
+| S&P 500 | 7,378.44 | 7,318.07 | +0.82% |
+| Nasdaq Composite | 25,028.96 | 24,745.98 | +1.14% |
+| Dow Jones | 50,106.46 | 49,781.23 | +0.65% |
+| EUR/USD | 1.07 | 1.07 | -0.01% |
+| Oro (futuro) | 3,629.40 | 3,618.60 | +0.30% |
+| Petroleo WTI (futuro) | 81.14 | 81.29 | -0.18% |
+| Bono Tesoro EE.UU. 10 anios (rendimiento %) | 5.03 | 5.01 | +0.34% |
 
 ## Mercado argentino
 
@@ -22,10 +22,10 @@ _Generado automaticamente a las 11:42 (hora Argentina)_
 |---|---|---|
 | Oficial | $1,605.00 | $1,655.00 |
 | Blue | $1,685.00 | $1,705.00 |
-| MEP (Bolsa) | $1,665.30 | $1,667.20 |
-| CCL | $1,755.30 | $1,755.80 |
-| Mayorista | $1,619.00 | $1,628.00 |
-| Cripto | $1,752.31 | $1,755.17 |
+| MEP (Bolsa) | $1,655.90 | $1,663.10 |
+| CCL | $1,748.80 | $1,751.30 |
+| Mayorista | $1,620.00 | $1,629.00 |
+| Cripto | $1,746.23 | $1,749.47 |
 | Tarjeta | $2,086.50 | $2,151.50 |
 
 ### Indices y riesgo pais
@@ -36,11 +36,11 @@ _Generado automaticamente a las 11:42 (hora Argentina)_
 ## Criptomonedas
 | Activo | Ultimo | Cierre anterior | Variacion |
 |---|---|---|---|
-| Bitcoin (BTC) | 46,472.29 | 47,973.51 | -3.13% |
-| Ethereum (ETH) | 1,490.68 | 1,544.79 | -3.50% |
-| BNB | 446.59 | 461.24 | -3.18% |
-| Solana (SOL) | 58.31 | 60.41 | -3.47% |
-| XRP | 0.76 | 0.78 | -2.96% |
+| Bitcoin (BTC) | 46,960.87 | 47,000.47 | -0.08% |
+| Ethereum (ETH) | 1,523.40 | 1,524.10 | -0.05% |
+| BNB | 452.21 | 453.50 | -0.28% |
+| Solana (SOL) | 58.83 | 59.15 | -0.54% |
+| XRP | 0.77 | 0.77 | -0.36% |
 
 ---
 _Fuentes: Yahoo Finance, DolarAPI, Ambito Financiero. Informe generado automaticamente; verificar datos antes de tomar decisiones de inversion._
